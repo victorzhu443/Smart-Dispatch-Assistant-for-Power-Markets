@@ -10,7 +10,7 @@
 #   TOOLKIT_TOKEN=<PAT> docker build --secret id=toolkit_token,env=TOOLKIT_TOKEN -t smart-dispatch-forecast:latest .
 # 3.11: the pinned, non-vulnerable python-dotenv/pytest releases require >=3.10,
 # and the test matrix already runs 3.10/3.12 -- 3.9 was the odd one out.
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 # Set working directory
 WORKDIR /app
